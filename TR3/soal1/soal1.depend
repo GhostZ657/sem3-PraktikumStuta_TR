@@ -1,0 +1,22 @@
+# depslib dependency file v1.0
+1743445502 source:c:\iqbal\semester 3\praktikum struktur data\tugas remote\tr3\soal1\main.cpp
+	<iostream>
+
+1790737631 source:c:\iqbal\semester 3\praktikum struktur data\tugas remote\tr3\soal1\pelajaran.cpp
+	<iostream>
+	"pelajaran.h"
+
+1790737049 c:\iqbal\semester 3\praktikum struktur data\tugas remote\tr3\soal1\pelajaran.h
+	<string>
+
+1790738098 source:c:\iqbal\semester 3\praktikum struktur data\tugas remote\tr3_iqbal hanafi_103062500009_25-02\soal1\main.cpp
+	<iostream>
+	"pelajaran.h"
+
+1791246422 c:\iqbal\semester 3\praktikum struktur data\tugas remote\tr3_iqbal hanafi_103062500009_25-02\soal1\pelajaran.h
+	<string>
+
+1790737631 source:c:\iqbal\semester 3\praktikum struktur data\tugas remote\tr3_iqbal hanafi_103062500009_25-02\soal1\pelajaran.cpp
+	<iostream>
+	"pelajaran.h"
+
