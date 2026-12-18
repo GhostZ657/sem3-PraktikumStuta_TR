@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1792377880 source:c:\iqbal\semester 3\praktikum struktur data\tr 5\soal 1\main.cpp
+	<iostream>
+	"Singlylist.h"
+
+1792377962 c:\iqbal\semester 3\praktikum struktur data\tr 5\soal 1\singlylist.h
+	<iostream>
+
+1792378011 source:c:\iqbal\semester 3\praktikum struktur data\tr 5\soal 1\singlylist.cpp
+	"Singlylist.h"
+
