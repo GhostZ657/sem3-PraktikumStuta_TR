@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1793259094 source:c:\iqbal\semester 3\praktikum struktur data\stack\stack\stack.cpp
+	<iostream>
+	"stack.h"
+
+1793259077 c:\iqbal\semester 3\praktikum struktur data\stack\stack\stack.h
+
